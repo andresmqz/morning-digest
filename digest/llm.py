@@ -7,7 +7,7 @@ import time
 
 class LLM:
     def __init__(self, cfg: dict):
-        self.provider = os.environ.get("LLM_PROVIDER", cfg.get("provider", "gemini")).lower()
+        self.provider = (os.environ.get("LLM_PROVIDER") or cfg.get("provider", "gemini")).lower()
         if self.provider == "gemini":
             from google import genai
             from google.genai import types
