@@ -1,4 +1,5 @@
 """The two LLM jobs: (1) group duplicate stories and pick the important ones, (2) condense each story."""
+import re
 from concurrent.futures import ThreadPoolExecutor
 
 from .fetch import article_text
@@ -46,11 +47,24 @@ Items:
     except Exception as e:
         print(f"  ! selection failed for {section['id']}: {e}")
         return []
+    raw = data.get("stories", []) if isinstance(data, dict) else data
     stories = []
-    for s in data.get("stories", [])[: section["max_stories"]]:
-        idx = [i for i in s.get("items", []) if isinstance(i, int) and 0 <= i < len(items)]
-        if idx and s.get("headline"):
-            stories.append({"headline": s["headline"], "items": [items[i] for i in idx]})
+    for s in (raw or [])[: section["max_stories"]]:
+        if not isinstance(s, dict):
+            continue
+        idx = []
+        for ref in s.get("items") or s.get("item_numbers") or s.get("ids") or []:
+            # models sometimes return 3, "3", "[3]" or {"id": 3}
+            if isinstance(ref, dict):
+                ref = ref.get("id", ref.get("item", ""))
+            m = re.search(r"\d+", str(ref))
+            if m and int(m.group()) < len(items) and int(m.group()) not in idx:
+                idx.append(int(m.group()))
+        headline = s.get("headline") or s.get("title")
+        if idx and headline:
+            stories.append({"headline": headline, "items": [items[i] for i in idx]})
+    if not stories:
+        print(f"  ! no usable stories in selection for {section['id']}; model returned: {str(data)[:600]}")
     return stories
 
 
@@ -78,6 +92,8 @@ Return {fmt}
     except Exception as e:
         print(f"  ! summary failed: {story['headline']} ({e})")
         return None
+    if not (data.get("summary") or "").strip():
+        print(f"  ! empty summary for '{story['headline']}'; model returned: {str(data)[:300]}")
     names = []
     for it in story["items"]:
         if it["source"] not in names:
