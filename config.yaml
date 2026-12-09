@@ -36,7 +36,6 @@ sections:
     words_per_story: 90
     feeds:
       - {name: BBC, url: "https://feeds.bbci.co.uk/news/world/rss.xml"}
-      - {name: The Guardian, url: "https://www.theguardian.com/world/rss"}
       - {name: Al Jazeera, url: "https://www.aljazeera.com/xml/rss/all.xml"}
       - {name: NPR, url: "https://feeds.npr.org/1004/rss.xml"}
       - {name: DW, url: "https://rss.dw.com/rdf/rss-en-world"}
@@ -50,7 +49,6 @@ sections:
       - {name: CNBC, url: "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"}
       - {name: CNBC, url: "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=20910258"}
       - {name: MarketWatch, url: "https://feeds.content.dowjones.io/public/rss/mw_topstories"}
-      - {name: Yahoo Finance, url: "https://finance.yahoo.com/news/rssindex"}
 
   - id: ai_tech
     title: AI & Tech
