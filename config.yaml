@@ -1,0 +1,107 @@
+# Morning Edition: everything you would want to tweak lives in this file.
+
+title: Morning Edition
+timezone: America/Mexico_City     # sets the date on the issue; change to Europe/Brussels after the move
+lookback_hours: 26                # default window for news; sections can override it
+reading_wpm: 230                  # used for the "x min read" estimate
+
+llm:
+  provider: gemini                # gemini | anthropic (env var LLM_PROVIDER overrides this)
+  gemini_model: gemini-3.5-flash-lite
+  anthropic_model: claude-haiku-5-5
+  max_parallel: 4                 # simultaneous summary calls
+
+# Prices come straight from the data source (Yahoo Finance via yfinance), never from the LLM.
+markets:
+  - {symbol: "^GSPC",     name: "S&P 500"}
+  - {symbol: "^IXIC",     name: "Nasdaq"}
+  - {symbol: "^STOXX50E", name: "Euro Stoxx 50"}
+  - {symbol: "^MXX",      name: "IPC Mexico"}
+  - {symbol: "^TNX",      name: "US 10Y yield", suffix: "%"}
+  - {symbol: "EURUSD=X",  name: "EUR/USD", decimals: 4}
+  - {symbol: "MXN=X",     name: "USD/MXN", decimals: 3}
+  - {symbol: "CL=F",      name: "WTI crude"}
+  - {symbol: "GC=F",      name: "Gold", decimals: 0}
+  - {symbol: "BTC-USD",   name: "Bitcoin", decimals: 0}
+  - {symbol: "ETH-USD",   name: "Ether", decimals: 0}
+
+# Sections appear in this order. A story picked in an earlier section is skipped in later
+# ones, so the same news never shows up twice. max_stories x words_per_story ≈ the section's length.
+# Budget total ≈ 2,000 words ≈ 10 minutes (plus ~1 min for the Dutch translations).
+sections:
+  - id: world
+    title: World
+    scope: major international news, geopolitics, conflicts, elections and diplomacy
+    max_stories: 7
+    words_per_story: 90
+    feeds:
+      - {name: BBC, url: "https://feeds.bbci.co.uk/news/world/rss.xml"}
+      - {name: The Guardian, url: "https://www.theguardian.com/world/rss"}
+      - {name: Al Jazeera, url: "https://www.aljazeera.com/xml/rss/all.xml"}
+      - {name: NPR, url: "https://feeds.npr.org/1004/rss.xml"}
+      - {name: DW, url: "https://rss.dw.com/rdf/rss-en-world"}
+
+  - id: markets
+    title: Markets
+    scope: financial markets, central banks, macroeconomic data, major company and earnings news
+    max_stories: 4
+    words_per_story: 80
+    feeds:
+      - {name: CNBC, url: "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"}
+      - {name: CNBC, url: "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=20910258"}
+      - {name: MarketWatch, url: "https://feeds.content.dowjones.io/public/rss/mw_topstories"}
+      - {name: Yahoo Finance, url: "https://finance.yahoo.com/news/rssindex"}
+
+  - id: ai_tech
+    title: AI & Tech
+    scope: artificial intelligence, AI companies and models, big tech, chips, software and science-tech
+    max_stories: 4
+    words_per_story: 80
+    feeds:
+      - {name: Ars Technica, url: "https://feeds.arstechnica.com/arstechnica/index"}
+      - {name: The Verge, url: "https://www.theverge.com/rss/index.xml"}
+      - {name: TechCrunch, url: "https://techcrunch.com/category/artificial-intelligence/feed/"}
+      - {name: MIT Technology Review, url: "https://www.technologyreview.com/feed/"}
+      - {name: Hacker News, url: "https://hnrss.org/best"}
+
+  - id: crypto
+    title: Crypto
+    scope: crypto markets, regulation, stablecoins, exchanges and major protocol news (no price-prediction pieces)
+    max_stories: 3
+    words_per_story: 70
+    feeds:
+      - {name: CoinDesk, url: "https://www.coindesk.com/arc/outboundfeeds/rss/"}
+      - {name: The Block, url: "https://www.theblock.co/rss.xml"}
+      - {name: Decrypt, url: "https://decrypt.co/feed"}
+
+  - id: belgium
+    title: Belgium
+    scope: news from Belgium - federal and regional politics, society, economy, Antwerp and Brussels
+    max_stories: 3
+    words_per_story: 80
+    translate_to: Dutch (as used in Flanders)   # each English paragraph is followed by its Dutch translation
+    lang: nl                                     # tells KOReader the translation is Dutch (hyphenation, dictionary)
+    feeds:
+      - {name: VRT NWS, url: "https://www.vrt.be/vrtnws/nl.rss.articles.xml"}
+      - {name: The Brussels Times, url: "https://www.brusselstimes.com/feed"}
+
+  - id: coffee
+    title: Coffee
+    scope: specialty coffee - harvests and green coffee prices, roasters, cafes, brewing equipment, competitions
+    max_stories: 2
+    words_per_story: 60
+    lookback_hours: 96            # coffee news is slower, so look back a few days
+    feeds:
+      - {name: Sprudge, url: "https://sprudge.com/feed"}
+      - {name: Perfect Daily Grind, url: "https://perfectdailygrind.com/feed/"}
+      - {name: Barista Magazine, url: "https://www.baristamagazine.com/feed/"}
+
+# One essay a day, outside the 10-minute budget. It is NOT copied into the digest:
+# the feed points KOReader at the original article, and the Kindle downloads it from there.
+long_read:
+  lookback_days: 10
+  feeds:
+    - {name: Aeon, url: "https://aeon.co/feed.rss"}
+    - {name: Noema, url: "https://www.noemamag.com/feed/"}
+    - {name: Longreads, url: "https://longreads.com/feed/"}
+    - {name: The Marginalian, url: "https://www.themarginalian.org/feed/"}
