@@ -35,7 +35,7 @@ Below are {len(items)} items from several outlets.
 2. Drop opinion and analysis columns, live blogs, podcasts, reviews, how-tos, deals and shopping, sponsored posts, sport, celebrity gossip, and anything outside the section scope.
 3. Drop stories that are already covered by these headlines from earlier sections:
 {covered_txt}
-4. Rank what is left by significance for a reader who wants to stay informed on this section's scope. Stories reported by several outlets usually matter more.
+{('Editor instructions for this section (follow strictly): ' + section['notes'].strip() + chr(10)) if section.get('notes') else ''}4. Rank what is left by significance for a reader who wants to stay informed on this section's scope. Stories reported by several outlets usually matter more.
 
 Return the top {section['max_stories']} at most, most important first:
 {{"stories": [{{"headline": "neutral factual headline, max 12 words", "items": [item numbers, best source first]}}]}}
@@ -133,3 +133,31 @@ def pick_long_read(llm, items: list[dict], history: set[str]) -> dict | None:
         return None
     text = article_text(it, max_chars=200_000)
     return {**it, "blurb": data.get("blurb", ""), "words": len(text.split())}
+
+
+NOTE_SYSTEM = (
+    "You write the short market note at the top of a daily briefing. Factual and neutral: "
+    "no predictions, no advice, no adjectives of judgement."
+)
+
+
+def market_note(llm, markets: list[dict], items: list[dict], words: int = 80) -> str:
+    if not markets:
+        return ""
+    table = "\n".join(f"- {m['name']}: {m['value']} ({m['change']:+.2f}% vs previous close)" for m in markets)
+    heads = "\n".join(f"- ({it['source']}) {it['title']} — {it['desc'][:200]}" for it in items[:40])
+    prompt = f"""Market data (latest close vs the close before):
+{table}
+
+Recent market headlines:
+{heads}
+
+Write a market note of about {words} words: how the main markets moved and, where the headlines say so,
+what drove the moves (attribute it, e.g. "according to CNBC"). Only use figures from the market data above;
+do not calculate or invent other numbers. If the headlines do not explain a move, just state the move.
+Return {{"note": "..."}}"""
+    try:
+        return (llm.json(NOTE_SYSTEM, prompt, max_tokens=500).get("note") or "").strip()
+    except Exception as e:
+        print(f"  ! market note failed: {e}")
+        return ""

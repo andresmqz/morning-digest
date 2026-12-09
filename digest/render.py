@@ -8,8 +8,13 @@ def _words(text: str) -> int:
 
 
 def render_issue(title: str, date_label: str, markets: list[dict], sections: list[dict],
-                 long_read: dict | None, wpm: int) -> tuple[str, int]:
+                 long_read: dict | None, wpm: int, quote: dict | None = None) -> tuple[str, int]:
     body, words = [], 0
+
+    if quote:
+        body.append(f'<blockquote class="quote"><p>“{escape(quote["text"])}”</p>'
+                    f'<p class="src">— Marcus Aurelius, <i>Meditations</i>, Book {escape(quote["book"])}</p></blockquote>')
+        words += _words(quote["text"])
 
     # In brief: the top two stories of the first three sections
     brief = []
@@ -34,6 +39,9 @@ def render_issue(title: str, date_label: str, markets: list[dict], sections: lis
                 )
             body.append("</table>")
             words += 3 * len(markets)
+        if sec.get("note"):
+            body.append(f"<p><b>Market note.</b> {escape(sec['note'])}</p>")
+            words += _words(sec["note"])
         for st in sec["stories"]:
             body.append(f"<h3>{escape(st['headline'])}</h3>")
             body.append(f"<p>{escape(st['summary'])}</p>")
@@ -64,6 +72,8 @@ def render_issue(title: str, date_label: str, markets: list[dict], sections: lis
  h1 {{ margin-bottom: 0; }} h2 {{ border-bottom: 1px solid #000; padding-bottom: .15em; margin-top: 1.6em; }}
  h3 {{ margin-bottom: .2em; }} p {{ margin-top: .2em; }}
  .src {{ font-size: .8em; color: #555; }}
+ blockquote.quote {{ margin: 1.2em 0 1.6em; padding: .2em 1em; border-left: 3px solid #000; font-style: italic; font-size: 1.05em; }}
+ blockquote.quote .src {{ font-style: normal; }}
  .tr {{ font-style: italic; border-left: 2px solid #999; padding-left: .7em; }} .meta {{ color: #555; }}
  table.markets {{ border-collapse: collapse; width: 100%; font-size: .9em; }}
  table.markets td, table.markets th {{ padding: .15em .4em; text-align: right; border-bottom: 1px solid #ccc; }}

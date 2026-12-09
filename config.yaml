@@ -4,6 +4,7 @@ title: Morning Edition
 timezone: America/Mexico_City     # sets the date on the issue; change to Europe/Brussels after the move
 lookback_hours: 26                # default window for news; sections can override it
 reading_wpm: 230                  # used for the "x min read" estimate
+daily_quote: data/meditations.json   # quote at the top of each issue; delete this line to turn it off
 
 llm:
   provider: gemini                # gemini | anthropic (env var LLM_PROVIDER overrides this)
@@ -27,23 +28,38 @@ markets:
 
 # Sections appear in this order. A story picked in an earlier section is skipped in later
 # ones, so the same news never shows up twice. max_stories x words_per_story ≈ the section's length.
-# Budget total ≈ 2,000 words ≈ 10 minutes (plus ~1 min for the Dutch translations).
+# Budget total ≈ 2,200 words ≈ 10-11 minutes (plus ~1 min for the Dutch translations).
 sections:
   - id: world
     title: World
     scope: major international news, geopolitics, conflicts, elections and diplomacy
-    max_stories: 7
+    max_stories: 6
     words_per_story: 90
+    notes: >
+      Include at most ONE story about the Middle East (Israel, Gaza, the West Bank, Iran, Lebanon,
+      Syria, Iraq, Yemen, the Gulf states) - only the single most significant one. Fill the other
+      slots with other regions. Leave Mexico and Belgium stories to their own sections.
     feeds:
       - {name: BBC, url: "https://feeds.bbci.co.uk/news/world/rss.xml"}
       - {name: Al Jazeera, url: "https://www.aljazeera.com/xml/rss/all.xml"}
       - {name: NPR, url: "https://feeds.npr.org/1004/rss.xml"}
       - {name: DW, url: "https://rss.dw.com/rdf/rss-en-world"}
 
+  - id: mexico
+    title: Mexico
+    scope: news from Mexico - federal politics, security, economy and the peso, US-Mexico relations
+    max_stories: 3
+    words_per_story: 80
+    notes: Skip opinion pieces and lifestyle or travel features.
+    feeds:
+      - {name: Mexico News Daily, url: "https://mexiconewsdaily.com/feed/"}
+      - {name: Expansión, url: "https://expansion.mx/rss"}
+
   - id: markets
     title: Markets
     scope: financial markets, central banks, macroeconomic data, major company and earnings news
-    max_stories: 4
+    market_note: true             # short "how markets moved and why" paragraph above the stories
+    max_stories: 3
     words_per_story: 80
     feeds:
       - {name: CNBC, url: "https://search.cnbc.com/rs/search/combinedcms/view.xml?partnerId=wrss01&id=10000664"}

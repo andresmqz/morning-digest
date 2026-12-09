@@ -2,6 +2,7 @@
 import argparse
 import json
 import os
+import random
 import time
 from datetime import datetime
 from pathlib import Path
@@ -9,7 +10,7 @@ from zoneinfo import ZoneInfo
 
 import yaml
 
-from .editor import pick_long_read, select_stories, summarize_all
+from .editor import market_note, pick_long_read, select_stories, summarize_all
 from .fetch import fetch_feeds
 from .llm import LLM
 from .markets import fetch_markets
@@ -29,6 +30,21 @@ def site_url(cfg: dict) -> str:
             return f"https://{owner.lower()}.github.io/"
         return f"https://{owner.lower()}.github.io/{name}/"
     return "http://localhost:8000/"
+
+
+def daily_quote(cfg: dict, now) -> dict | None:
+    """A different quote each day: walks a fixed shuffled order, so no repeats until the list is used up."""
+    path = cfg.get("daily_quote")
+    if not path:
+        return None
+    try:
+        quotes = json.loads((ROOT / path).read_text(encoding="utf-8"))["quotes"]
+    except Exception as e:
+        print(f"  ! quote file unreadable: {e}")
+        return None
+    order = list(range(len(quotes)))
+    random.Random(1634).shuffle(order)
+    return quotes[order[now.date().toordinal() % len(quotes)]]
 
 
 def main():
@@ -61,8 +77,10 @@ def main():
         done = summarize_all(llm, stories, sec.get("words_per_story", 80), parallel, sec.get("translate_to"))
         covered += [s["headline"] for s in done]
         print(f"  -> {len(done)} stories")
-        if done or (sec["id"] == "markets" and markets):
-            sections.append({"id": sec["id"], "title": sec["title"], "stories": done, "lang": sec.get("lang", "")})
+        note = market_note(llm, markets, items) if sec.get("market_note") else ""
+        if done or note or (sec["id"] == "markets" and markets):
+            sections.append({"id": sec["id"], "title": sec["title"], "stories": done,
+                             "lang": sec.get("lang", ""), "note": note})
 
     long_read = None
     if cfg.get("long_read"):
@@ -71,8 +89,10 @@ def main():
         items = fetch_feeds(lr["feeds"], time.time() - lr.get("lookback_days", 10) * 86400)
         long_read = pick_long_read(llm, items, history)
 
+    quote = daily_quote(cfg, now)
     title = cfg.get("title", "Morning Edition")
-    page, minutes = render_issue(title, date_label, markets, sections, long_read, cfg.get("reading_wpm", 230))
+    page, minutes = render_issue(title, date_label, markets, sections, long_read,
+                                 cfg.get("reading_wpm", 230), quote)
     (OUT / f"{date_id}.html").write_text(page, encoding="utf-8")
     print(f"Wrote docs/{date_id}.html ({minutes} min read)")
 
