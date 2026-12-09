@@ -14,18 +14,19 @@ class LLM:
 
             self._types = types
             self.client = genai.Client(api_key=os.environ["GEMINI_API_KEY"])
-            self.model = os.environ.get("LLM_MODEL", cfg.get("gemini_model", "gemini-3.5-flash-lite"))
+            self.model = os.environ.get("LLM_MODEL") or cfg.get("gemini_model", "gemini-3.5-flash-lite")
         elif self.provider == "anthropic":
             import anthropic
 
             self.client = anthropic.Anthropic()  # reads ANTHROPIC_API_KEY
-            self.model = os.environ.get("LLM_MODEL", cfg.get("anthropic_model", "claude-haiku-5-5"))
+            self.model = os.environ.get("LLM_MODEL") or cfg.get("anthropic_model", "claude-haiku-5-5")
         else:
             raise ValueError(f"Unknown LLM provider: {self.provider}")
         print(f"LLM: {self.provider} / {self.model}")
 
     def complete(self, system: str, prompt: str, max_tokens: int = 1500) -> str:
-        for attempt in range(4):
+        attempts = 7
+        for attempt in range(attempts):
             try:
                 if self.provider == "gemini":
                     r = self.client.models.generate_content(
@@ -47,10 +48,12 @@ class LLM:
                 )
                 return "".join(b.text for b in r.content if getattr(b, "type", "") == "text")
             except Exception as e:  # rate limits, transient 5xx
-                if attempt == 3:
+                if attempt == attempts - 1:
                     raise
-                wait = 5 * (2 ** attempt)
-                print(f"  LLM error ({e.__class__.__name__}: {e}); retrying in {wait}s")
+                # use the wait time the API asks for (free-tier rate limits), else back off
+                hint = re.search(r"retry in ([\d.]+)s", str(e))
+                wait = float(hint.group(1)) + 2 if hint else min(60, 5 * (2 ** attempt))
+                print(f"  LLM busy ({e.__class__.__name__}: {str(e)[:80]}…); retrying in {wait:.0f}s")
                 time.sleep(wait)
         return ""
 
