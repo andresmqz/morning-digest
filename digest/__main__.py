@@ -57,6 +57,11 @@ def main():
     now = datetime.now(tz)
     date_id = now.strftime("%Y-%m-%d")
     date_label = now.strftime("%A %-d %B %Y")
+    OUT.mkdir(exist_ok=True)
+    scheduled = os.environ.get("GITHUB_EVENT_NAME") == "schedule"
+    if scheduled and (OUT / f"{date_id}.html").exists():
+        print(f"Issue {date_id} already exists; this backup run has nothing to do.")
+        return
     llm = LLM(cfg.get("llm", {}))
     parallel = cfg.get("llm", {}).get("max_parallel", 4)
     OUT.mkdir(exist_ok=True)
@@ -83,7 +88,11 @@ def main():
                              "lang": sec.get("lang", ""), "note": note})
 
     long_read = None
-    if cfg.get("long_read"):
+    today = state.get("today", {})
+    if today.get("date") == date_id and today.get("long_read"):
+        long_read = today["long_read"]
+        print(f"Long read: keeping today's pick ({long_read['title']})")
+    elif cfg.get("long_read"):
         print("Long read…")
         lr = cfg["long_read"]
         items = fetch_feeds(lr["feeds"], time.time() - lr.get("lookback_days", 10) * 86400)
@@ -113,6 +122,7 @@ def main():
             "description": long_read.get("blurb", ""),
         })
         history.add(long_read["link"])
+        state["today"] = {"date": date_id, "long_read": long_read}
     (OUT / "feed.xml").write_text(render_feed(title, base, entries), encoding="utf-8")
 
     issues = sorted((p.stem for p in OUT.glob("20*.html")), reverse=True)
