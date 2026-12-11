@@ -1,21 +1,29 @@
 {
  "long_reads": [
-  "https://longreads.com/2026/12/01/switched-at-birth-rolling-stone/",
   "https://aeon.co/essays/we-need-to-rethink-global-capitalism-to-see-asias-role",
   "https://longreads.com/2026/12/09/boltzmann-brains-quanta/",
-  "https://aeon.co/essays/what-altered-states-reveal-about-the-shape-of-the-mind"
+  "https://aeon.co/essays/what-altered-states-reveal-about-the-shape-of-the-mind",
+  "https://aeon.co/essays/mach-vs-planck-the-feud-over-whether-reality-exists-without-us",
+  "https://longreads.com/2026/12/01/switched-at-birth-rolling-stone/"
  ],
  "today": {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "long_read": {
-   "title": "Switched at Birth: How Two Men Spent 36 Years Living Each Other\u2019s Lives",
-   "link": "https://longreads.com/2026/12/01/switched-at-birth-rolling-stone/",
-   "source": "Longreads",
-   "desc": "\"Jeremy Morrison and Kyle Bylin were the only two babies born on a cold night in Grafton, North Dakota, in 1988. When one of them took a DNA test decades later, everything changed.\"",
-   "feed_text": "Getting switched at birth is more common than you might think. According to Brenna Ehrlich reporting for Rolling Stone , as many as 20,000 babies are switched at birth annually, but most errors are discovered before the newborns leave the hospital. In her new piece, she tells the story of Jeremy Morrison and Kyle Bylin, both born on January 26, 1988 at Unity Medical Center in Grafton, North Dakota. The babies were tagged incorrectly and sent home with the wrong families, an error discovered almost by chance nearly 40 years later. Kyle met his biological dad, Terry, that Thanksgiving when he went home to North Dakota to visit Keith. Climbing into Terry\u2019s black diesel pickup, Kyle noted that they shared the same dark eyes. Terry was full of stories \u2014 how he raised hell as a kid, tearing through the countryside on snowmobiles, chasing girls. When the two pulled up in front of Texas Roadhouse to have lunch, Kyle gave Terry an appraising look. \u201cYou know, Terry,\u201d he said, \u201cyou probably held me back at the hospital, at least once.\u201d Terry, the outgoing chatterbox, went quiet then. Terry is stoic now, talking about the revelation that he\u2019d missed out on all those years with Kyle. \u201cThere\u2019s nothing I can do about it. I just got to start accepting it for what it is now,\u201d he says. \u201cAs I said [to Kyle\u2019s dad], \u2018Well, Keith, we\u2019ll come out of this with an extra boy, and we got each other as a friend.\u2019\u201d Read the story",
-   "ts": 1796141379,
-   "blurb": "This piece explores the profound personal and legal ramifications for two men who discover they were switched at birth in a rural hospital.",
-   "words": 362
+   "title": "The vindication of Ernst Mach?",
+   "link": "https://aeon.co/essays/mach-vs-planck-the-feud-over-whether-reality-exists-without-us",
+   "source": "Aeon",
+   "desc": "Is physics meant to describe reality \u2013 or only what we observe? His explosive quarrel with Max Planck may finally be settled - by Katharine Mullen Read on Aeon",
+   "feed_text": "",
+   "ts": 1796986800,
+   "blurb": "This essay explores the historical scientific debate between Ernst Mach and Max Planck regarding whether physics describes objective reality or merely human observations.",
+   "words": 3363
+  }
+ },
+ "issues": {
+  "2026-12-11": {
+   "title": "Morning Edition - Fri 11 Dec 2026",
+   "minutes": 10,
+   "updated": "2026-12-11T18:00:27Z"
   }
  }
 }

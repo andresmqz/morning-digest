@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feed xmlns="http://www.w3.org/2005/Atom" xmlns:dc="http://purl.org/dc/terms/" xmlns:opds="http://opds-spec.org/2010/catalog">
+  <id>urn:morning-edition:catalog</id>
+  <title>Morning Edition</title>
+  <updated>2026-12-11T18:00:27Z</updated>
+  <author><name>Morning Edition</name></author>
+  <link rel="self" href="https://andresmqz.github.io/morning-digest/opds.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
+  <link rel="start" href="https://andresmqz.github.io/morning-digest/opds.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
+  <entry>
+    <title>Morning Edition - Fri 11 Dec 2026</title>
+    <id>urn:morning-edition:2026-12-11</id>
+    <updated>2026-12-11T18:00:27Z</updated>
+    <author><name>Morning Edition</name></author>
+    <dc:language>en</dc:language>
+    <dc:issued>2026-12-11</dc:issued>
+    <summary>10 min read</summary>
+    <link rel="http://opds-spec.org/acquisition" href="https://andresmqz.github.io/morning-digest/epub/morning-edition-2026-12-11.epub" type="application/epub+zip"/>
+  </entry>
+</feed>
