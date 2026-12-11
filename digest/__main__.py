@@ -4,7 +4,7 @@ import json
 import os
 import random
 import time
-from datetime import datetime
+from datetime import datetime, timezone
 from pathlib import Path
 from zoneinfo import ZoneInfo
 
@@ -14,7 +14,8 @@ from .editor import market_note, pick_long_read, select_stories, summarize_all
 from .fetch import fetch_feeds
 from .llm import LLM
 from .markets import fetch_markets
-from .render import render_feed, render_index, render_issue
+from .epub import render_opds, write_epub
+from .render import issue_chapters, render_feed, render_index, render_issue
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "docs"
@@ -106,6 +107,19 @@ def main():
     print(f"Wrote docs/{date_id}.html ({minutes} min read)")
 
     base = site_url(cfg)
+
+    # EPUB + OPDS catalog for the Xteink X3 (CrossInk)
+    if cfg.get("epub", True):
+        book_title = f"{title} - {now.strftime('%a %-d %b %Y')}"
+        chapters, _ = issue_chapters(markets, sections, long_read, cfg.get("reading_wpm", 230), quote, epub=True)
+        write_epub(OUT / "epub" / f"morning-edition-{date_id}.epub", book_title, date_id, date_label, minutes, chapters)
+        catalog = state.setdefault("issues", {})
+        catalog[date_id] = {"title": book_title, "minutes": minutes,
+                            "updated": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ")}
+        listed = [dict(date_id=d, **catalog[d]) for d in sorted(catalog, reverse=True)
+                  if (OUT / "epub" / f"morning-edition-{d}.epub").exists()][: cfg.get("opds_issues", 14)]
+        (OUT / "opds.xml").write_text(render_opds(title, base, listed), encoding="utf-8")
+        print(f"Wrote docs/epub/morning-edition-{date_id}.epub and docs/opds.xml ({len(listed)} issues)")
     entries = [{
         "title": f"{title} – {now.strftime('%a %-d %b')}",
         "link": f"{base}{date_id}.html",
