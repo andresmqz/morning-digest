@@ -1,22 +1,23 @@
 {
  "long_reads": [
-  "https://aeon.co/essays/we-need-to-rethink-global-capitalism-to-see-asias-role",
-  "https://longreads.com/2026/12/09/boltzmann-brains-quanta/",
   "https://aeon.co/essays/what-altered-states-reveal-about-the-shape-of-the-mind",
+  "https://aeon.co/essays/we-need-to-rethink-global-capitalism-to-see-asias-role",
   "https://aeon.co/essays/mach-vs-planck-the-feud-over-whether-reality-exists-without-us",
-  "https://longreads.com/2026/12/01/switched-at-birth-rolling-stone/"
+  "https://longreads.com/2026/12/01/switched-at-birth-rolling-stone/",
+  "https://longreads.com/2026/12/09/boltzmann-brains-quanta/",
+  "https://aeon.co/essays/why-do-so-few-nations-know-which-ecosystems-they-have"
  ],
  "today": {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "long_read": {
-   "title": "The vindication of Ernst Mach?",
-   "link": "https://aeon.co/essays/mach-vs-planck-the-feud-over-whether-reality-exists-without-us",
+   "title": "Our vital systems",
+   "link": "https://aeon.co/essays/why-do-so-few-nations-know-which-ecosystems-they-have",
    "source": "Aeon",
-   "desc": "Is physics meant to describe reality \u2013 or only what we observe? His explosive quarrel with Max Planck may finally be settled - by Katharine Mullen Read on Aeon",
+   "desc": "The world runs on ecosystems. But most nations cannot say which they have, where they are, or whether they\u2019re failing - by Nathalie Pettorelli Read on Aeon",
    "feed_text": "",
-   "ts": 1796986800,
-   "blurb": "This essay explores the historical scientific debate between Ernst Mach and Max Planck regarding whether physics describes objective reality or merely human observations.",
-   "words": 3363
+   "ts": 1796900400,
+   "blurb": "This essay explores how nations struggle to manage and track vital global ecosystems because most lack comprehensive data on their locations and health.",
+   "words": 4033
   }
  },
  "issues": {
@@ -24,6 +25,11 @@
    "title": "Morning Edition - Fri 11 Dec 2026",
    "minutes": 10,
    "updated": "2026-12-11T18:00:27Z"
+  },
+  "2026-12-12": {
+   "title": "Morning Edition - Sat 12 Dec 2026",
+   "minutes": 9,
+   "updated": "2026-12-12T16:03:34Z"
   }
  }
 }
