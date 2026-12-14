@@ -1,24 +1,25 @@
 {
  "long_reads": [
-  "https://longreads.com/2026/12/01/switched-at-birth-rolling-stone/",
   "https://aeon.co/essays/what-altered-states-reveal-about-the-shape-of-the-mind",
-  "https://longreads.com/2026/12/09/boltzmann-brains-quanta/",
-  "https://aeon.co/essays/we-need-to-rethink-global-capitalism-to-see-asias-role",
+  "https://longreads.com/2026/12/11/what-are-onlyfans-creators-really-selling/",
   "https://aeon.co/essays/why-do-so-few-nations-know-which-ecosystems-they-have",
+  "https://longreads.com/2026/12/01/switched-at-birth-rolling-stone/",
+  "https://aeon.co/essays/louis-hartzs-critique-of-the-liberal-tradition-in-america",
   "https://aeon.co/essays/mach-vs-planck-the-feud-over-whether-reality-exists-without-us",
-  "https://longreads.com/2026/12/11/what-are-onlyfans-creators-really-selling/"
+  "https://longreads.com/2026/12/09/boltzmann-brains-quanta/",
+  "https://aeon.co/essays/we-need-to-rethink-global-capitalism-to-see-asias-role"
  ],
  "today": {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "long_read": {
-   "title": "What are OnlyFans Creators Really Selling?",
-   "link": "https://longreads.com/2026/12/11/what-are-onlyfans-creators-really-selling/",
-   "source": "Longreads",
-   "desc": "\"The highest earners on the adult-content site are not the most sexually explicit, but the ones who offer the illusion of a real relationship.\"",
-   "feed_text": "Much has been written about OnlyFans, but Hannah Wohl\u2019s piece is particularly well reported, drawing on five years of ethnographic research with OnlyFans creators in Los Angeles. She opens with Siri Dahl, an OnlyFans creator wrestling with how much of her sex life with her partner, Coco, she wants to share. From there, Wohl broadens out to explore the economics of the platform before turning to the impact of AI on creators. This is a nuanced piece, effectively exploring the very human intricacies of this world. To attract new subscribers, creators build audiences on other social media platforms, such as Instagram, and then funnel those followers to their OnlyFans accounts. For creators without an existing fanbase, performing something extreme might seem a good fast track to name recognition. But these accounts often prove to be \u201cchurn and burn\u201d, fading into obscurity once the creator reaches peak sexual explicitness and the content becomes repetitive. Retaining subscribers requires something more durable: a persona to which fans can become attached. Read the story",
-   "ts": 1797008833,
-   "blurb": "An exploration of the economics and emotional dynamics behind high-earning OnlyFans creators and the illusion of intimacy.",
-   "words": 377
+   "title": "Liberal absolutism",
+   "link": "https://aeon.co/essays/louis-hartzs-critique-of-the-liberal-tradition-in-america",
+   "source": "Aeon",
+   "desc": "The great and misunderstood Louis Hartz warned that American liberalism, held as a national faith, leaves no room for dissent - by Harvey Neptune Read on Aeon",
+   "feed_text": "",
+   "ts": 1797246000,
+   "blurb": "Harvey Neptune examines Louis Hartz's influential theory that American liberalism functions as an unquestioned national faith that marginalizes dissent.",
+   "words": 4551
   }
  },
  "issues": {
@@ -36,6 +37,11 @@
    "title": "Morning Edition - Sun 13 Dec 2026",
    "minutes": 10,
    "updated": "2026-12-13T13:10:05Z"
+  },
+  "2026-12-14": {
+   "title": "Morning Edition - Mon 14 Dec 2026",
+   "minutes": 9,
+   "updated": "2026-12-14T13:09:59Z"
   }
  }
 }
