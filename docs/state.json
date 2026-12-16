@@ -1,26 +1,27 @@
 {
  "long_reads": [
   "https://longreads.com/2026/12/01/switched-at-birth-rolling-stone/",
-  "https://aeon.co/essays/what-altered-states-reveal-about-the-shape-of-the-mind",
-  "https://aeon.co/essays/louis-hartzs-critique-of-the-liberal-tradition-in-america",
-  "https://www.themarginalian.org/2026/12/14/marie-howe-the-maples/",
-  "https://longreads.com/2026/12/11/what-are-onlyfans-creators-really-selling/",
   "https://aeon.co/essays/we-need-to-rethink-global-capitalism-to-see-asias-role",
+  "https://www.themarginalian.org/2026/12/14/marie-howe-the-maples/",
+  "https://aeon.co/essays/why-do-so-few-nations-know-which-ecosystems-they-have",
+  "https://aeon.co/essays/what-altered-states-reveal-about-the-shape-of-the-mind",
+  "https://longreads.com/2026/12/11/what-are-onlyfans-creators-really-selling/",
+  "https://aeon.co/essays/louis-hartzs-critique-of-the-liberal-tradition-in-america",
   "https://longreads.com/2026/12/09/boltzmann-brains-quanta/",
-  "https://aeon.co/essays/mach-vs-planck-the-feud-over-whether-reality-exists-without-us",
-  "https://aeon.co/essays/why-do-so-few-nations-know-which-ecosystems-they-have"
+  "https://aeon.co/essays/ai-is-a-good-scientific-tool-no-more-but-also-no-less",
+  "https://aeon.co/essays/mach-vs-planck-the-feud-over-whether-reality-exists-without-us"
  ],
  "today": {
-  "date": "2026-12-15",
+  "date": "2026-12-16",
   "long_read": {
-   "title": "How Should You Live Your Life",
-   "link": "https://www.themarginalian.org/2026/12/14/marie-howe-the-maples/",
-   "source": "The Marginalian",
-   "desc": "\u201cJudging whether life is or is not worth living amounts to answering the fundamental question of philosophy,\u201d Albert Camus wrote in one of the most sobering opening pages in literature. So here you are, having answered affirmatively, consciously or not, now facing the second fundamental question that ripples out of the first: How shall you live?\u2026",
-   "feed_text": "\u201cJudging whether life is or is not worth living amounts to answering the fundamental question of philosophy,\u201d Albert Camus wrote in one of the most sobering opening pages in literature . So here you are, having answered affirmatively, consciously or not, now facing the second fundamental question that ripples out of the first: How shall you live? Perhaps the sharpest, most recurrent shock of being alive is the realization that no one can give you a ready-made answer \u2014 not your parents or your teachers, not scripture or Stoicism, not psychotherapy or psilocybin, not the old dharma teacher or the new pope. Only life itself. Only what Seamus Heaney called \u201cyour own secret knowledge,\u201d which you may spend your life learning, but which is always whispering to you if you get still enough and quiet enough to discern its voice through the clangor of confusion and the din of shoulds. In this sense, Nietzsche was right to caution that \u201cno one can build you the bridge on which you, and only you, must cross the river of life.\u201d In another, he was wrong in depicting life as a river you stand on the banks watching and waiting to cross without getting wet. No: You are the water. You are a molecule afloat among all the other molecules of everything else alive, the flow of life living itself through you, an answer complete unto itself. This is why I\u2019ll take, over all the world\u2019s philosophy combined, Marie Howe\u2019s spare and stunning poem \u201cThe Maples,\u201d found in her New and Selected Poems ( public library ) \u2014 that benediction of a book that won her the Pulitzer Prize \u2014 read here by sapling-poet Rose Hanzlik to the sound of Debussy: THE MAPLES by Marie Howe I asked the stand of maples behind the house, How should I live my life? They said, shhh shhh shhh\u2026 How should I live, I asked, and the leaves seemed to ripple and gleam. A bird called from a branch in its own tongue, And from a branch, across the yard, another bird answered. A squirrel scrambled up a trunk then along the length of a branch. Stand still, I thought, See how long you can bear that. Try to stand still, if only for a few moments, drinking light breathing Couple with two kindred answers to the same question in the same medium \u2014 Mary Oliver\u2019s \u201cI Go Down to the Shore\u201d and Anna Belle Kaufmann\u2019s \u201cCold Solace\u201d \u2014 then revisit Marie\u2019s timeless hymn to being human . donating = loving For seventeen years, I have been spending hundreds of hours and thousands of dollars each month composing The Marginalian (which bore the outgrown name Brain Pickings for its first fifteen years). It has remained free and ad-free and alive thanks to patronage from readers. I have no staff, no interns, no assistant \u2014 a thoroughly one-woman labor of love that is also my life and my livelihood. If this labor makes your own life more livable in any way, please consider lending a helping hand with a donation . Your support makes all the difference. newsletter The Marginalian has a free weekly newsletter. It comes out on Sundays and offers the week\u2019s most inspiring reading. Here\u2019s what to expect . Like? Sign up.",
-   "ts": 1797285926,
-   "blurb": "This piece explores philosophical inquiries into the meaning of life and whether existence is fundamentally worth living.",
-   "words": 435
+   "title": "Structural limits",
+   "link": "https://aeon.co/essays/ai-is-a-good-scientific-tool-no-more-but-also-no-less",
+   "source": "Aeon",
+   "desc": "AlphaFold is AI\u2019s greatest gift to science. But predicting a protein\u2019s shape is not the same as understanding why it folds - by Gregor Greslehner Read on Aeon",
+   "feed_text": "",
+   "ts": 1797332400,
+   "blurb": "This essay explores the scientific implications of AlphaFold, examining why predicting a protein's 3D shape is not equivalent to understanding the underlying mechanics of how and why it folds.",
+   "words": 3089
   }
  },
  "issues": {
@@ -48,6 +49,11 @@
    "title": "Morning Edition - Tue 15 Dec 2026",
    "minutes": 10,
    "updated": "2026-12-15T07:40:39Z"
+  },
+  "2026-12-16": {
+   "title": "Morning Edition - Wed 16 Dec 2026",
+   "minutes": 11,
+   "updated": "2026-12-16T13:10:40Z"
   }
  }
 }
