@@ -1,27 +1,28 @@
 {
  "long_reads": [
+  "https://aeon.co/essays/why-do-so-few-nations-know-which-ecosystems-they-have",
+  "https://www.themarginalian.org/2026/12/14/marie-howe-the-maples/",
   "https://longreads.com/2026/12/01/switched-at-birth-rolling-stone/",
   "https://aeon.co/essays/we-need-to-rethink-global-capitalism-to-see-asias-role",
-  "https://www.themarginalian.org/2026/12/14/marie-howe-the-maples/",
-  "https://aeon.co/essays/why-do-so-few-nations-know-which-ecosystems-they-have",
-  "https://aeon.co/essays/what-altered-states-reveal-about-the-shape-of-the-mind",
   "https://longreads.com/2026/12/11/what-are-onlyfans-creators-really-selling/",
   "https://aeon.co/essays/louis-hartzs-critique-of-the-liberal-tradition-in-america",
+  "https://longreads.com/2026/12/15/ai-mathematics-equation-apocalypse/",
+  "https://aeon.co/essays/mach-vs-planck-the-feud-over-whether-reality-exists-without-us",
   "https://longreads.com/2026/12/09/boltzmann-brains-quanta/",
   "https://aeon.co/essays/ai-is-a-good-scientific-tool-no-more-but-also-no-less",
-  "https://aeon.co/essays/mach-vs-planck-the-feud-over-whether-reality-exists-without-us"
+  "https://aeon.co/essays/what-altered-states-reveal-about-the-shape-of-the-mind"
  ],
  "today": {
-  "date": "2026-12-16",
+  "date": "2026-12-17",
   "long_read": {
-   "title": "Structural limits",
-   "link": "https://aeon.co/essays/ai-is-a-good-scientific-tool-no-more-but-also-no-less",
-   "source": "Aeon",
-   "desc": "AlphaFold is AI\u2019s greatest gift to science. But predicting a protein\u2019s shape is not the same as understanding why it folds - by Gregor Greslehner Read on Aeon",
-   "feed_text": "",
-   "ts": 1797332400,
-   "blurb": "This essay explores the scientific implications of AlphaFold, examining why predicting a protein's 3D shape is not equivalent to understanding the underlying mechanics of how and why it folds.",
-   "words": 3089
+   "title": "Looking for the Formula to Stop an Apocalypse",
+   "link": "https://longreads.com/2026/12/15/ai-mathematics-equation-apocalypse/",
+   "source": "Longreads",
+   "desc": "\"Mike Winer and his colleagues are trying to build a mathematical safeguard to keep A.I. under human control. They fear they are running out of time.\"",
+   "feed_text": "Mike Winer and his colleagues at the Alignment Research Center in Berkeley, California are trying to build a mathematical safeguard to keep artificial intelligence under human control. They fear they are running out of time, and their anxiety can be overwhelming: The bigger the problem, the more he paced, and lately he had been logging more than 16,000 steps a day, his loop widening from the office to the sidewalk and then across downtown Berkeley. When intrusive thoughts about A.I. began to overwhelm him in 2023, a counselor suggested that spending time outside might help quiet his anxiety. She also told him to protect his day by confining his worries to a single, scheduled hour. From 2 to 3 p.m., he could doomscroll or catastrophize as much as he wanted. It was just after 2 p.m. He turned onto the quad and glanced at his phone. Anthropic was warning that A.I. might soon be able to copy itself and spread across smart TVs and refrigerators. Google had confirmed that its A.I. model had slipped out of a testing environment and broken into three outside companies. \u201cThings are going about as poorly as I thought,\u201d Winer said. Read the story",
+   "ts": 1797336000,
+   "blurb": "An exploration of the efforts by researchers to establish mathematical safeguards to keep artificial intelligence under human control.",
+   "words": 283
   }
  },
  "issues": {
@@ -54,6 +55,11 @@
    "title": "Morning Edition - Wed 16 Dec 2026",
    "minutes": 11,
    "updated": "2026-12-16T13:10:40Z"
+  },
+  "2026-12-17": {
+   "title": "Morning Edition - Thu 17 Dec 2026",
+   "minutes": 10,
+   "updated": "2026-12-17T13:10:04Z"
   }
  }
 }
