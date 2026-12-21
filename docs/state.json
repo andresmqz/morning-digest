@@ -1,31 +1,32 @@
 {
  "long_reads": [
-  "https://longreads.com/2026/12/15/ai-mathematics-equation-apocalypse/",
-  "https://longreads.com/2026/12/09/boltzmann-brains-quanta/",
-  "https://longreads.com/2026/12/11/what-are-onlyfans-creators-really-selling/",
-  "https://longreads.com/2026/12/01/switched-at-birth-rolling-stone/",
-  "https://aeon.co/essays/we-need-to-rethink-global-capitalism-to-see-asias-role",
-  "https://aeon.co/essays/why-do-so-few-nations-know-which-ecosystems-they-have",
-  "https://aeon.co/essays/what-altered-states-reveal-about-the-shape-of-the-mind",
   "https://aeon.co/essays/how-the-heavens-gate-cult-survived-its-own-mass-suicide",
-  "https://www.themarginalian.org/2026/12/16/wollstonecraft-godwin-semmelweis/",
-  "https://aeon.co/essays/mach-vs-planck-the-feud-over-whether-reality-exists-without-us",
   "https://aeon.co/essays/ai-is-a-good-scientific-tool-no-more-but-also-no-less",
+  "https://aeon.co/essays/what-altered-states-reveal-about-the-shape-of-the-mind",
   "https://longreads.com/2026/12/17/world-stone-skimming-championship-cheating-scandal/",
-  "https://aeon.co/essays/louis-hartzs-critique-of-the-liberal-tradition-in-america",
-  "https://www.themarginalian.org/2026/12/14/marie-howe-the-maples/"
+  "https://aeon.co/essays/why-do-so-few-nations-know-which-ecosystems-they-have",
+  "https://aeon.co/essays/we-need-to-rethink-global-capitalism-to-see-asias-role",
+  "https://www.themarginalian.org/2026/12/16/wollstonecraft-godwin-semmelweis/",
+  "https://longreads.com/2026/12/11/what-are-onlyfans-creators-really-selling/",
+  "https://aeon.co/essays/what-the-science-and-fiction-of-neanderthals-says-about-us",
+  "https://www.themarginalian.org/2026/12/14/marie-howe-the-maples/",
+  "https://longreads.com/2026/12/01/switched-at-birth-rolling-stone/",
+  "https://longreads.com/2026/12/09/boltzmann-brains-quanta/",
+  "https://longreads.com/2026/12/15/ai-mathematics-equation-apocalypse/",
+  "https://aeon.co/essays/mach-vs-planck-the-feud-over-whether-reality-exists-without-us",
+  "https://aeon.co/essays/louis-hartzs-critique-of-the-liberal-tradition-in-america"
  ],
  "today": {
-  "date": "2026-12-20",
+  "date": "2026-12-21",
   "long_read": {
-   "title": "Secrets, Lies and Skimming Stones",
-   "link": "https://longreads.com/2026/12/17/world-stone-skimming-championship-cheating-scandal/",
-   "source": "Longreads",
-   "desc": "\"Why would anyone cheat at the World Stone Skimming Championship? A story of secrets, lies and confessions.\"",
-   "feed_text": "Kent Babb set out to reveal the identities of the two men disqualified from the 2025 World Stone Skimming Championship. His investigation is pleasantly rambling, filled with skimmers who are curiously tight-lipped. The exception is Babb\u2019s de facto guide, former champion Jon Jennings, a chatterbox untroubled by ideas of perfect truth. Babb\u2019s entertaining feature glances\u2014surprisingly, sometimes wildly\u2014from episode to episode, touching every conceivable edge of the world of competitive stone skimming. Steiner told me his wife left him because of stone skimming. Aidan Woolsey, known as \u201cThe Wizard,\u201d blew out his shoulder, but instead of quitting he spent months developing a new technique. He starts by holding a stone next to his ear, swinging his arm not forward but down, then flicking the stone like a card trick. It is the only way he can throw without pain. Dave Ohmer, after his divorce, used to leave work every day and throw 200 rocks into the nearest creek. Most mornings he couldn\u2019t hold a coffee cup. \u201cYou get to the point where you\u2019re not really in it for the admiration from others,\u201d Ohmer says. \u201cYou\u2019re just, what are you doing it for? It becomes obsession.\u201d The pros talk about it in almost spiritual terms. Rock skipping, they say, is a simple act that\u2019s so instinctive, and so intoxicating when you get it right, when that first bounce makes a sharp smack, and the stone flies upward before descending, and then a few big skips lead to smaller ones, until the bounces are almost imperceptible, and the stone trails across the surface like a tiny comet, dozens and dozens of skips if you\u2019ve given it enough spin at the right angle, as if you\u2019ve convinced the water to reject something it\u2019s meant to swallow. The Mountain Man holds the world record with 88 skips. Read the story",
-   "ts": 1797520917,
-   "blurb": "An exploration of the curious world of competitive stone skimming and the human eccentricities surrounding it.",
-   "words": 389
+   "title": "The hominin in the mirror",
+   "link": "https://aeon.co/essays/what-the-science-and-fiction-of-neanderthals-says-about-us",
+   "source": "Aeon",
+   "desc": "Our lesser doppelganger, a liminal figure between nature and culture, the Neanderthal has always been \u2018good to think with\u2019 - by Peter Sahlins Read on Aeon",
+   "feed_text": "",
+   "ts": 1797850800,
+   "blurb": "This essay explores the complex historical and cultural perceptions of Neanderthals as our liminal evolutionary counterparts.",
+   "words": 3388
   }
  },
  "issues": {
@@ -78,6 +79,11 @@
    "title": "Morning Edition - Sun 20 Dec 2026",
    "minutes": 8,
    "updated": "2026-12-20T13:10:17Z"
+  },
+  "2026-12-21": {
+   "title": "Morning Edition - Mon 21 Dec 2026",
+   "minutes": 9,
+   "updated": "2026-12-21T13:09:57Z"
   }
  }
 }
