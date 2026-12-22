@@ -1,32 +1,33 @@
 {
  "long_reads": [
-  "https://aeon.co/essays/how-the-heavens-gate-cult-survived-its-own-mass-suicide",
-  "https://aeon.co/essays/ai-is-a-good-scientific-tool-no-more-but-also-no-less",
-  "https://aeon.co/essays/what-altered-states-reveal-about-the-shape-of-the-mind",
-  "https://longreads.com/2026/12/17/world-stone-skimming-championship-cheating-scandal/",
-  "https://aeon.co/essays/why-do-so-few-nations-know-which-ecosystems-they-have",
   "https://aeon.co/essays/we-need-to-rethink-global-capitalism-to-see-asias-role",
-  "https://www.themarginalian.org/2026/12/16/wollstonecraft-godwin-semmelweis/",
-  "https://longreads.com/2026/12/11/what-are-onlyfans-creators-really-selling/",
-  "https://aeon.co/essays/what-the-science-and-fiction-of-neanderthals-says-about-us",
-  "https://www.themarginalian.org/2026/12/14/marie-howe-the-maples/",
-  "https://longreads.com/2026/12/01/switched-at-birth-rolling-stone/",
   "https://longreads.com/2026/12/09/boltzmann-brains-quanta/",
-  "https://longreads.com/2026/12/15/ai-mathematics-equation-apocalypse/",
+  "https://www.themarginalian.org/2026/12/14/marie-howe-the-maples/",
   "https://aeon.co/essays/mach-vs-planck-the-feud-over-whether-reality-exists-without-us",
-  "https://aeon.co/essays/louis-hartzs-critique-of-the-liberal-tradition-in-america"
+  "https://aeon.co/essays/how-whole-brain-models-map-our-turbulent-consciousness",
+  "https://aeon.co/essays/why-do-so-few-nations-know-which-ecosystems-they-have",
+  "https://www.themarginalian.org/2026/12/16/wollstonecraft-godwin-semmelweis/",
+  "https://aeon.co/essays/what-the-science-and-fiction-of-neanderthals-says-about-us",
+  "https://longreads.com/2026/12/11/what-are-onlyfans-creators-really-selling/",
+  "https://longreads.com/2026/12/17/world-stone-skimming-championship-cheating-scandal/",
+  "https://longreads.com/2026/12/01/switched-at-birth-rolling-stone/",
+  "https://longreads.com/2026/12/15/ai-mathematics-equation-apocalypse/",
+  "https://aeon.co/essays/ai-is-a-good-scientific-tool-no-more-but-also-no-less",
+  "https://aeon.co/essays/louis-hartzs-critique-of-the-liberal-tradition-in-america",
+  "https://aeon.co/essays/how-the-heavens-gate-cult-survived-its-own-mass-suicide",
+  "https://aeon.co/essays/what-altered-states-reveal-about-the-shape-of-the-mind"
  ],
  "today": {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "long_read": {
-   "title": "The hominin in the mirror",
-   "link": "https://aeon.co/essays/what-the-science-and-fiction-of-neanderthals-says-about-us",
+   "title": "Mapping our dynamic minds",
+   "link": "https://aeon.co/essays/how-whole-brain-models-map-our-turbulent-consciousness",
    "source": "Aeon",
-   "desc": "Our lesser doppelganger, a liminal figure between nature and culture, the Neanderthal has always been \u2018good to think with\u2019 - by Peter Sahlins Read on Aeon",
+   "desc": "Whole-brain modelling promises a cartography of the turbulent, efficient patterns that make emotion and thought possible - by Morten L Kringelbach & Gustavo Deco Read on Aeon",
    "feed_text": "",
-   "ts": 1797850800,
-   "blurb": "This essay explores the complex historical and cultural perceptions of Neanderthals as our liminal evolutionary counterparts.",
-   "words": 3388
+   "ts": 1797937200,
+   "blurb": "This essay explores how modern whole-brain computational modelling helps us understand the complex, dynamic neural patterns underlying human thought and emotion.",
+   "words": 3193
   }
  },
  "issues": {
@@ -84,6 +85,11 @@
    "title": "Morning Edition - Mon 21 Dec 2026",
    "minutes": 9,
    "updated": "2026-12-21T13:09:57Z"
+  },
+  "2026-12-22": {
+   "title": "Morning Edition - Tue 22 Dec 2026",
+   "minutes": 11,
+   "updated": "2026-12-22T13:10:19Z"
   }
  }
 }
