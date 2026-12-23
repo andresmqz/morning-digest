@@ -1,33 +1,34 @@
 {
  "long_reads": [
-  "https://aeon.co/essays/we-need-to-rethink-global-capitalism-to-see-asias-role",
-  "https://longreads.com/2026/12/09/boltzmann-brains-quanta/",
-  "https://www.themarginalian.org/2026/12/14/marie-howe-the-maples/",
-  "https://aeon.co/essays/mach-vs-planck-the-feud-over-whether-reality-exists-without-us",
-  "https://aeon.co/essays/how-whole-brain-models-map-our-turbulent-consciousness",
   "https://aeon.co/essays/why-do-so-few-nations-know-which-ecosystems-they-have",
   "https://www.themarginalian.org/2026/12/16/wollstonecraft-godwin-semmelweis/",
-  "https://aeon.co/essays/what-the-science-and-fiction-of-neanderthals-says-about-us",
-  "https://longreads.com/2026/12/11/what-are-onlyfans-creators-really-selling/",
-  "https://longreads.com/2026/12/17/world-stone-skimming-championship-cheating-scandal/",
-  "https://longreads.com/2026/12/01/switched-at-birth-rolling-stone/",
   "https://longreads.com/2026/12/15/ai-mathematics-equation-apocalypse/",
   "https://aeon.co/essays/ai-is-a-good-scientific-tool-no-more-but-also-no-less",
   "https://aeon.co/essays/louis-hartzs-critique-of-the-liberal-tradition-in-america",
   "https://aeon.co/essays/how-the-heavens-gate-cult-survived-its-own-mass-suicide",
-  "https://aeon.co/essays/what-altered-states-reveal-about-the-shape-of-the-mind"
+  "https://aeon.co/essays/what-altered-states-reveal-about-the-shape-of-the-mind",
+  "https://aeon.co/essays/the-work-of-a-doula-is-not-as-midwife-or-doctor-but-witness",
+  "https://aeon.co/essays/how-whole-brain-models-map-our-turbulent-consciousness",
+  "https://longreads.com/2026/12/11/what-are-onlyfans-creators-really-selling/",
+  "https://www.themarginalian.org/2026/12/14/marie-howe-the-maples/",
+  "https://aeon.co/essays/we-need-to-rethink-global-capitalism-to-see-asias-role",
+  "https://longreads.com/2026/12/17/world-stone-skimming-championship-cheating-scandal/",
+  "https://aeon.co/essays/mach-vs-planck-the-feud-over-whether-reality-exists-without-us",
+  "https://longreads.com/2026/12/09/boltzmann-brains-quanta/",
+  "https://aeon.co/essays/what-the-science-and-fiction-of-neanderthals-says-about-us",
+  "https://longreads.com/2026/12/01/switched-at-birth-rolling-stone/"
  ],
  "today": {
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "long_read": {
-   "title": "Mapping our dynamic minds",
-   "link": "https://aeon.co/essays/how-whole-brain-models-map-our-turbulent-consciousness",
+   "title": "Doulas at the threshold",
+   "link": "https://aeon.co/essays/the-work-of-a-doula-is-not-as-midwife-or-doctor-but-witness",
    "source": "Aeon",
-   "desc": "Whole-brain modelling promises a cartography of the turbulent, efficient patterns that make emotion and thought possible - by Morten L Kringelbach & Gustavo Deco Read on Aeon",
+   "desc": "The war over childbirth pits safety against sovereignty. I\u2019m a doula, and I\u2019ve learned that each side sees only half the risk - by Sunni Hart Read on Aeon",
    "feed_text": "",
-   "ts": 1797937200,
-   "blurb": "This essay explores how modern whole-brain computational modelling helps us understand the complex, dynamic neural patterns underlying human thought and emotion.",
-   "words": 3193
+   "ts": 1797591600,
+   "blurb": "This essay explores the complex landscape of childbirth through the lens of a doula, examining the tension between medical safety and maternal sovereignty.",
+   "words": 5270
   }
  },
  "issues": {
@@ -90,6 +91,11 @@
    "title": "Morning Edition - Tue 22 Dec 2026",
    "minutes": 11,
    "updated": "2026-12-22T13:10:19Z"
+  },
+  "2026-12-23": {
+   "title": "Morning Edition - Wed 23 Dec 2026",
+   "minutes": 9,
+   "updated": "2026-12-23T13:10:06Z"
   }
  }
 }
